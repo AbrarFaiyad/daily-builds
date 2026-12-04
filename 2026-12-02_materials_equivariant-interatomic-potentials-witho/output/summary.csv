@@ -1,0 +1,10 @@
+test,value,unit
+n_atoms,8.000000e+00,count
+min_pair_distance,1.015195e+00,A
+potential_energy,-1.085479e+00,eV
+max_abs_force,1.515445e+01,eV/A
+max_fd_force_error,5.600663e-08,eV/A
+rotation_energy_error,4.884981e-15,eV
+rotation_force_error,7.283063e-14,eV/A
+nve_relative_drift_dt1fs,2.494558e-02,dimensionless
+nve_relative_drift_dt0p5fs,4.959486e-03,dimensionless
