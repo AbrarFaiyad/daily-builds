@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+poretorch @ git+https://github.com/joehart2001/poretorch@2ed8130e1b52c20b0ab659e8592fe7bb093e93bb
+ase==3.30.0
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+tqdm==4.70.1
+papermill==2.7.0
+ipykernel==7.4.0
+nbformat==5.11.1
