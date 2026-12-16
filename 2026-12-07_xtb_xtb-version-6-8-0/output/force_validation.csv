@@ -1,0 +1,3 @@
+distance_angstrom,step_angstrom,analytical_force_ev_per_angstrom,numerical_force_ev_per_angstrom,absolute_error_ev_per_angstrom
+2.3,0.01,-1.4576691111107867,-1.4575207052317296,0.00014840587905706748
+2.3,0.005,-1.4576691111107867,-1.4576317392254623,3.737188532437763e-05

@@ -1,0 +1,7 @@
+model,test_subset,n_train,n_test,held_cluster,mae,rmse
+Random baseline,All environments,90,45,0,0.004748748259126735,0.006100188842785832
+Random baseline,Selected cluster,90,15,0,0.007879006461679916,0.009070828401736812
+Random baseline,Other clusters,90,30,0,0.0031836191578501444,0.0038312520054931813
+Environment holdout,All environments,90,45,0,0.0066338912449106875,0.009135738207280327
+Environment holdout,Selected cluster,90,15,0,0.012945022490843247,0.014687359283493063
+Environment holdout,Other clusters,90,30,0,0.003478325621944408,0.00416332889965919

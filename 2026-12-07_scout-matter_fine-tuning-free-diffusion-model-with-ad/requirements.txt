@@ -1,0 +1,5 @@
+torch==2.8.0
+numpy==2.2.6
+matplotlib==3.10.3
+papermill==2.6.0
+ipykernel==6.29.5

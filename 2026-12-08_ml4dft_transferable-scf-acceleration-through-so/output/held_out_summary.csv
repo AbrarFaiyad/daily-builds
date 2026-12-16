@@ -1,0 +1,2 @@
+total_systems,held_out_systems,default_converged,learned_converged,valid_pairs,energy_disagreements,fewer_cycles,equal_cycles,more_cycles,mean_default_cycles,mean_learned_cycles,mean_cycles_saved,cycle_reduction_percent,max_absolute_energy_difference_hartree,interpretation
+24,8,8,8,8,0,6,2,0,7.375,6.125,1.25,16.949152542372882,2.8421709430404007e-13,The learned initialization reduced the mean SCF iteration count among valid held-out pairs.

@@ -1,0 +1,4 @@
+generator,sample_count,mean_reward,target_fraction,mean_dopant_count,mean_neighbor_pairs,unique_configurations,unique_feasible_configurations
+uniform_exact_enumeration,256,-3.578125,0.03125,4.0,5.0,256,8
+original_diffusion,8192,-2.67303466796875,0.0487060546875,3.5589599609375,3.9556884765625,256,8
+reinforcement_learning,8192,0.96661376953125,0.978271484375,2.0081787109375,0.0235595703125,17,1
