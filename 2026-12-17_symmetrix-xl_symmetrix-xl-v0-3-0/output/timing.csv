@@ -1,0 +1,3 @@
+calculator,mean_seconds_per_eval,std_seconds,atom_steps_per_second
+MACE reference (PyTorch),0.037392,0.004098,1711.6
+Symmetrix-XL,0.079204,0.000408,808.0
