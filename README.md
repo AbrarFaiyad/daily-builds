@@ -4,6 +4,7 @@ Small learning notebooks built each day by a GitHub Actions workflow. The newest
 
 | Date | Package | What it shows | Ran |
 | --- | --- | --- | --- |
+| 2026-12-18 | flashcart | flashcart-fast-cartesian-tensor-products | yes |
 | 2026-12-17 | symmetrix-xl | symmetrix-xl-v0-3-0 | yes |
 | 2026-12-08 | skmd-examples | stein-kernelized-molecular-dynamics-for | yes |
 | 2026-12-08 | ml4dft | transferable-scf-acceleration-through-so | yes |
