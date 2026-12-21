@@ -1,0 +1,3 @@
+test,r_OH_angstrom,angle_HOH_deg,E_ref_Ha,E_pred_Ha,dE_Ha,max_abs_dgamma,fro_dgamma,electrons_pred
+0,0.96,104.0,-74.929074,-74.93319,-0.004115,0.003004,0.006018,10.0033
+1,1.0,108.0,-74.933404,-74.932143,0.00126,0.00282,0.00625,10.0003
