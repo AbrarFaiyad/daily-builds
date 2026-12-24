@@ -1,0 +1,13 @@
+stage,mode_index,freq_meV,imaginary
+strained,0,-8.7064,1
+strained,1,-8.7064,1
+strained,2,-8.7064,1
+strained,3,-0.0000,0
+strained,4,0.0000,0
+strained,5,0.0000,0
+remediated,0,-0.0000,0
+remediated,1,-0.0000,0
+remediated,2,0.0000,0
+remediated,3,9.3392,0
+remediated,4,9.3904,0
+remediated,5,9.5483,0

@@ -4,6 +4,7 @@ Small learning notebooks built each day by a GitHub Actions workflow. The newest
 
 | Date | Package | What it shows | Ran |
 | --- | --- | --- | --- |
+| 2026-12-24 | vibroml | vibroml-an-automated-toolkit-for-high-th | yes |
 | 2026-12-23 | aimnetcentral | transferable-machine-learning-interatomi | yes |
 | 2026-12-21 | qmlearn | machine-learning-the-two-electron-reduce | no |
 | 2026-12-20 | i-pi | efficient-fluctuation-rescaled-acceptanc | yes |
