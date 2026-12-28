@@ -4,6 +4,7 @@ Small learning notebooks built each day by a GitHub Actions workflow. The newest
 
 | Date | Package | What it shows | Ran |
 | --- | --- | --- | --- |
+| 2026-12-28 | padarthkhoj-tools | padarthkhoj-tools-platform-independent-w | yes |
 | 2026-12-25 | lumacryst | lumacryst-v0-1-1 | yes |
 | 2026-12-24 | vibroml | vibroml-an-automated-toolkit-for-high-th | yes |
 | 2026-12-23 | aimnetcentral | transferable-machine-learning-interatomi | yes |
