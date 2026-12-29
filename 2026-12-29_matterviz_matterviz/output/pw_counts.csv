@@ -1,0 +1,5 @@
+profile,cutoff_level,cutoff_Ry,cutoff_eV,n_plane_waves,occupied_bands
+standard-synthetic,normal,31.0,421.8,6747,8
+standard-synthetic,high,41.0,557.8,10262,8
+stringent-synthetic,normal,66.0,898.0,20958,24
+stringent-synthetic,high,95.0,1292.5,36193,24
