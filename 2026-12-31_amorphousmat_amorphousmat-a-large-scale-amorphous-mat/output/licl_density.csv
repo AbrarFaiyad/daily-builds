@@ -1,0 +1,5 @@
+label,scale,rattled,volume_A3,density_ase_g_cm3,density_analytic_g_cm3
+crystal_x0.95,0.95,0,115.7505,2.432482,2.432482
+crystal_x1.00,1.0,0,135.0057,2.085549,2.085549
+crystal_x1.05,1.05,0,156.2860,1.801576,1.801576
+rattled_x1.00,1.0,1,135.0057,2.085549,2.085549
